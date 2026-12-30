@@ -2,7 +2,7 @@
 
 **Money in. Clarity out.** A merchant workbench demo: invoices, payments, pending funds, partial refunds and payout recovery.
 
-[Open the live demo](https://pushpendramishra35.github.io/settledesk-demo/)
+[Open the live demo](https://pushpendramishra35.github.io/settledesk-demo/) · [Five-minute walkthrough](docs/demo.md)
 
 ![Desktop workbench](docs/screenshots/desktop.jpg)
 
